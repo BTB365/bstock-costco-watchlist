@@ -1293,10 +1293,10 @@
   "refreshNote": "BStock/Cloudflare returned a verification page, so the previous listing snapshot was preserved instead of being erased.",
   "manifestCoverage": "BStock preview rows are included where the full manifest endpoint is not externally available.",
   "refreshErrors": [],
-  "lastRefreshAttempt": "2026-12-08T23:58:20.646Z",
+  "lastRefreshAttempt": "2026-12-10T03:59:31.991Z",
   "refreshDiagnostics": {
     "url": "https://bstock.com/all-auctions?savedSearchId=696e3b9488671096827bcdd8",
     "title": "Just a moment...",
-    "bodySnippet": "Verification successful. Waiting for bstock.com to respond<div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div>(function(){window._cf_chl_opt = {cFPWv: 'b',cH: 'CscuU102eEiEHmkqcHRmBIe6nT2fg8C22t99Y8Lvr9DUvApDWe_OLD_lXfraQ6Dwq72Vh1ovLrAv0snml4jmZkFf0lrZr_VhHWqp3akM1x6MyO2y0ujMgUMVHZ9FI551cQ',cITimeS: '1796774288',cRay: 'a66fb7666ac69314',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/all-auctions?savedSearchId=696e3b9488671096827bcdd8\\u0026__c"
+    "bodySnippet": "Verification successful. Waiting for bstock.com to respond<div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div>(function(){window._cf_chl_opt = {cFPWv: 'b',cH: 'Ci-J7RjsgZcS3f8kdYVa6DhL9poiGuuM3gpzxFq3wEemTC6mj1CXcIB2o5a5S89YYAYeLqMvLcoXLzxydp7qSd9XeUt5KUAOUYjJ-Icz7_SI40nDKA96ceyFfsl5eyKeAg',cITimeS: '1796875159',cRay: 'a67956142f34cc24',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/all-auctions?savedSearchId=696e3b9488671096827bcdd8\\u0026__c"
   }
 }
