@@ -1289,14 +1289,14 @@
       "manifestRowsShown": 6
     }
   ],
-  "refreshStatus": "blocked-preserved",
-  "refreshNote": "BStock/Cloudflare returned a verification page, so the previous listing snapshot was preserved instead of being erased.",
+  "refreshStatus": "ok-empty-preserved",
+  "refreshNote": "No active listing links were returned by the saved search; previous snapshot preserved to avoid accidental data loss.",
   "manifestCoverage": "BStock preview rows are included where the full manifest endpoint is not externally available.",
   "refreshErrors": [],
-  "lastRefreshAttempt": "2026-12-19T17:29:57.863Z",
+  "lastRefreshAttempt": "2026-12-20T17:39:12.419Z",
   "refreshDiagnostics": {
     "url": "https://bstock.com/all-auctions?savedSearchId=696e3b9488671096827bcdd8",
-    "title": "Just a moment...",
-    "bodySnippet": "Verification successful. Waiting for bstock.com to respond<div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'CqjZX_nbc_epFbJK8tG9nfwViXgYjdLpiFs-h-ip1sqrM5nc_H-sHWnXjJGMsSTQIPqAgt_21Qew3A47S8ZKMUxapuzZfWk6Ca7dOdP18J-6L2wdy1rT6IWo-ep0PfbIFA',cITimeS: '1797701385',cRay: 'a6c8219bdc541c37',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/all-auctions?savedSearchId=696e3b9488671096827bcdd8\\u0026__c"
+    "title": "Down for maintenance | B-Stock",
+    "bodySnippet": "We'll be back soonB-Stock is down for scheduled maintenance.Thank you for your patience. Please check back shortly."
   }
 }
